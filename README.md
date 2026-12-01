@@ -7,15 +7,7 @@ series, paper VIII).
 **DOI:** [10.5281/zenodo.24706240](https://doi.org/10.5281/zenodo.24706240)
 
 
-> **Status.** This repository is the reference code for one measurement, not a
-> toolbox and not a pipeline you can point at arbitrary data and trust. It
-> supports a specific claim: that the relation between two functional fields
-> inside one container can be read as the increment of their joint persistent
-> homology over the sum of their parts, and that this increment alternates
-> between a positive regime (co-dyeing) and a negative one (friction) in a way
-> that tracks the phase alignment of the two fields rather than cognitive load.
-> It does not claim that the sample sizes involved support population inference,
-> and nothing here should be read as such.
+> **Status.** This repository contains the analysis pipeline and topological metric implementation. Raw fMRI data are hosted on OpenNeuro; users must download the dataset and run preprocessing to generate ROI time series before executing the scripts.
 
 ## The measurement
 
