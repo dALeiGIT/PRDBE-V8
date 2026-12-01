@@ -7,7 +7,7 @@ series, paper VIII).
 **DOI:** [10.5281/zenodo.24706240](https://doi.org/10.5281/zenodo.24706240)
 
 
-> **Status.** This repository provides the reference implementation of the topological analysis pipeline and the ΔA_intra metric. Raw fMRI datasets are available on OpenNeuro. Users need to download the data and perform standard preprocessing to obtain ROI time-series inputs required for the scripts.
+> **Status.** This repository contains the reference implementation for the topological analysis pipeline and ΔA_intra metric described in the manuscript. Raw fMRI data used in this work are publicly available on OpenNeuro.
 >
 > 
 ## The measurement
