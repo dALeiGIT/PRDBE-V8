@@ -4,7 +4,8 @@ Reference implementation of the analysis in *The Single Container Dynamics:
 Topological Co-dyeing and Friction within One Functional Container* (PRDBE
 series, paper VIII).
 
-**DOI:** pending — mint the release on Zenodo and replace this line.
+**DOI:** [10.5281/zenodo.24706240](https://doi.org/10.5281/zenodo.24706240)
+
 
 > **Status.** This repository is the reference code for one measurement, not a
 > toolbox and not a pipeline you can point at arbitrary data and trust. It
