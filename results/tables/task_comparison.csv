@@ -1,0 +1,4 @@
+task,cognitive demand,r,delta_a_intra,co_dyeing_pct,dmn_strength,cen_strength,n_windows
+autobio,"self-reference, episodic retrieval",0.57,-0.675,4.2,3.05,1.85,80
+self,"self-evaluation, inference about others",0.75,-0.641,11.2,3.33,1.98,80
+nback,"external attention, updating",0.82,-0.530,16.9,2.60,1.65,80

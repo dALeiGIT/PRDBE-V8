@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the archived release and the manuscript."
+title: "PRDBE-V8: Topological Co-dyeing and Friction within One Functional Container"
+abstract: >-
+  Reference implementation of the intra-container relative increment of persistent
+  homology between two functional fields, used to measure co-dyeing and friction
+  within a single functional container.
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Lei
+    orcid: "https://orcid.org/0009-0001-2956-3494"
+repository-code: "https://github.com/dALeiGIT/PRDBE-V8"
+url: "https://github.com/dALeiGIT/PRDBE-V8"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-01
+keywords:
+  - persistent homology
+  - topological data analysis
+  - default-mode network
+  - central executive network
+  - consciousness dynamics
