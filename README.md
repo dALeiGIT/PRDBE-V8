@@ -7,8 +7,9 @@ series, paper VIII).
 **DOI:** [10.5281/zenodo.24706240](https://doi.org/10.5281/zenodo.24706240)
 
 
-> **Status.** This repository contains the analysis pipeline and topological metric implementation. Raw fMRI data are hosted on OpenNeuro; users must download the dataset and run preprocessing to generate ROI time series before executing the scripts.
-
+> **Status.** This repository provides the reference implementation of the topological analysis pipeline and the ΔA_intra metric. Raw fMRI datasets are available on OpenNeuro. Users need to download the data and perform standard preprocessing to obtain ROI time-series inputs required for the scripts.
+>
+> 
 ## The measurement
 
 For a set of regions Ω inside one time window, build the Vietoris–Rips
